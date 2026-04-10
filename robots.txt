@@ -1,0 +1,24 @@
+User-agent: *
+Disallow: /
+Disallow: /d/
+Disallow: /robots.txt
+Disallow: /logs.txt
+Disallow: /index.php
+Disallow: /audio.mp3
+Disallow: /beep.mp3
+Disallow: /backvk.png
+Disallow: /backvk2.png
+Disallow: /backharu.png
+Disallow: /123.jpg
+Disallow: /123.webp
+Disallow: /video.mp4
+Disallow: /d/index.html
+Disallow: /d/audio.mp3
+Disallow: /d/beep.mp3
+Disallow: /d/backvk.png
+Disallow: /d/backvk2.png
+Disallow: /d/backharu.png
+Disallow: /d/123.jpg
+Disallow: /d/123.webp
+Disallow: /d/video.mp4
+
